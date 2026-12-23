@@ -25,3 +25,23 @@ Lab2-subline/temp-dependencies.md
 Lab2-subline/ex7_embed_rank/glove50.gz
 Lab2-subline/ex7_embed_rank/GoogleNews-vectors-negative300.bin
 nltk_data/
+
+# Pre-trained Word2Vec & Google News binaries
+*word2vec*
+GoogleNews-vectors-negative300.bin
+GoogleNews-vectors-negative300.bin.gz
+
+# Common embedding & model extensions
+*.bin
+*.bin.gz
+*.vec
+*.kv
+*.kv.vectors.npy
+*.model
+*.model.wv.vectors.npy
+*.model.syn1neg.npy
+
+# Local model & Gensim data folders
+gensim-data/
+models/
+embeddings/
