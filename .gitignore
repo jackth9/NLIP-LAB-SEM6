@@ -19,3 +19,9 @@ env/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Lab2-subline: temporary dependencies and models
+Lab2-subline/temp-dependencies.md
+Lab2-subline/ex7_embed_rank/glove50.gz
+Lab2-subline/ex7_embed_rank/GoogleNews-vectors-negative300.bin
+nltk_data/
